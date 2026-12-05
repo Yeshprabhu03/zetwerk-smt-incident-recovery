@@ -49,5 +49,14 @@
     <section class="section split alt readiness-section" id="readiness"><div class="section-label">06A / PRODUCTION READINESS</div><div><h2>The pilot proved the workflow. A rollout would prove the system.</h2><div class="readiness-grid"><div><b>Validate</b><p>Expand across stations, shifts, incident types, and operators against a consistent baseline.</p></div><div><b>Operate</b><p>Add access controls, audit logs, alert delivery monitoring, ownership dates, and exception queues.</p></div><div><b>Scale</b><p>Monitor data freshness, duplicate events, missing owners, acknowledgement latency, and recovery time.</p></div></div><p class="callout">The ~12-minute result is an observed two-week pilot signal with a small sample—not a production-scale causal claim.</p></div></section>
   </main>
   <footer><span>Yeshwanth Dayananda · Northstar Manufacturing case study</span><span>Synthetic public reconstruction · 2026</span></footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const model = document.querySelector('.architecture-board');
+      const incident = document.querySelector('#incident');
+      const findings = document.querySelector('#findings');
+      if (model && incident) incident.before(model);
+      if (model && findings) model.after(findings);
+    });
+  </script>
 </body>
 </html>
