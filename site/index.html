@@ -50,13 +50,15 @@
   </main>
   <footer><span>Yeshwanth Dayananda · Northstar Manufacturing case study</span><span>Synthetic public reconstruction · 2026</span></footer>
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
+    const reorderCaseStudy = () => {
       const model = document.querySelector('.architecture-board');
       const incident = document.querySelector('#incident');
       const findings = document.querySelector('#findings');
       if (model && incident) incident.before(model);
       if (model && findings) model.after(findings);
-    });
+    };
+    reorderCaseStudy();
+    document.addEventListener('DOMContentLoaded', reorderCaseStudy);
   </script>
 </body>
 </html>
