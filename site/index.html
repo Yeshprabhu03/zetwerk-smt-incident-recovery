@@ -51,11 +51,29 @@
   <footer><span>Yeshwanth Dayananda · Northstar Manufacturing case study</span><span>Synthetic public reconstruction · 2026</span></footer>
   <script>
     const reorderCaseStudy = () => {
-      const model = document.querySelector('.architecture-board');
-      const incident = document.querySelector('#incident');
-      const findings = document.querySelector('#findings');
-      if (model && incident) incident.before(model);
-      if (model && findings) model.after(findings);
+      const main = document.querySelector('main');
+      if (!main) return;
+      const sections = [...main.children].filter((el) => el.tagName === 'SECTION');
+      const byLabel = (label) => sections.find((el) => el.querySelector('.section-label')?.textContent.trim().startsWith(label));
+      const ordered = [
+        main.querySelector('.hero'),
+        main.querySelector('.metric-strip'),
+        byLabel('01 / CONTEXT'),
+        byLabel('02 / DISCOVERY'),
+        byLabel('02B / PLANT + DIGITAL MODEL'),
+        byLabel('02C / DISCOVERY FINDINGS'),
+        byLabel('03 / THE SIGNAL'),
+        byLabel('04 / SOLUTION'),
+        byLabel('05 / TECHNICAL WORK'),
+        byLabel('05A / DATA AND LOGIC'),
+        byLabel('05B / ENGINEERING DECISIONS'),
+        byLabel('05C / EVIDENCE ARTIFACTS'),
+        byLabel('06 / PILOT RESULT'),
+        byLabel('06A / PRODUCTION READINESS'),
+        byLabel('07 / ROLE LENSES'),
+        byLabel('08 / REFLECTION')
+      ].filter(Boolean);
+      ordered.forEach((section) => main.appendChild(section));
     };
     reorderCaseStudy();
     document.addEventListener('DOMContentLoaded', reorderCaseStudy);
