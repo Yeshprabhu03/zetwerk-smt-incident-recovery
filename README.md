@@ -2,7 +2,7 @@
 
 ## From plant integration to faster recovery
 
-This repository is a public-safe reconstruction of a manufacturing systems integration project from my work at **Northstar Manufacturing** (an anonymized company name). The original program integrated a newly acquired plant into the company's operating ecosystem. During discovery, I identified a focused opportunity on the SMT line: when a station incident occurred, ownership was resolved through cross-functional coordination rather than a fast, explicit routing workflow.
+This repository is a public-safe reconstruction of a manufacturing systems integration project from my work at **Northstar Manufacturing (name changed for NDA)**. The original program integrated a newly acquired plant into the company's operating ecosystem. During discovery, I identified a focused opportunity on the SMT line: when a station incident occurred, ownership was resolved through cross-functional coordination rather than a fast, explicit routing workflow.
 
 In the original two-week pilot and demo period, observed mean time to recovery (MTTR) moved from approximately **40–50 minutes to about 12 minutes**. The sample was small, so this is a directional pilot result rather than a production-scale benchmark.
 
