@@ -1,6 +1,6 @@
 # Electronics manufacturing orientation
 
-This is a simplified, public-safe map of where the SMT incident workflow sits in an electronics manufacturing operation. It is an orientation model, not a claim about Zetwerk's confidential architecture. The visual deliberately follows a left-to-right teaching sequence: shop floor, source systems, integration and data, then the people and workflows that use the result.
+This is a simplified, public-safe map of where the SMT incident workflow sits in an electronics manufacturing operation. It is an orientation model, not a claim about Northstar Manufacturing's confidential architecture. The visual deliberately follows a left-to-right teaching sequence: shop floor, source systems, integration and data, then the people and workflows that use the result.
 
 ```mermaid
 flowchart LR
