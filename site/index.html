@@ -50,40 +50,10 @@
   </main>
   <footer><span>Yeshwanth Dayananda · Northstar Manufacturing case study</span><span>Synthetic public reconstruction · 2026</span></footer>
   <script>
-    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    document.documentElement.style.overflowAnchor = 'none';
-    const reorderCaseStudy = () => {
-      const main = document.querySelector('main');
-      if (!main) return;
-      const sections = [...main.children].filter((el) => el.tagName === 'SECTION');
-      const byLabel = (label) => sections.find((el) => el.querySelector('.section-label')?.textContent.trim().startsWith(label));
-      const ordered = [
-        main.querySelector('.hero'),
-        main.querySelector('.metric-strip'),
-        byLabel('01 / CONTEXT'),
-        byLabel('02 / DISCOVERY'),
-        byLabel('02B / PLANT + DIGITAL MODEL'),
-        byLabel('02C / DISCOVERY FINDINGS'),
-        byLabel('03 / THE SIGNAL'),
-        byLabel('04 / SOLUTION'),
-        byLabel('05 / TECHNICAL WORK'),
-        byLabel('05A / DATA AND LOGIC'),
-        byLabel('05B / ENGINEERING DECISIONS'),
-        byLabel('05C / EVIDENCE ARTIFACTS'),
-        byLabel('06 / PILOT RESULT'),
-        byLabel('06A / PRODUCTION READINESS'),
-        byLabel('08 / REFLECTION')
-      ].filter(Boolean);
-      ordered.forEach((section) => main.appendChild(section));
-      const roleLenses = byLabel('07 / ROLE LENSES');
-      if (roleLenses) roleLenses.remove();
-      const reflection = byLabel('08 / REFLECTION');
-      if (reflection) reflection.querySelector('.section-label').textContent = '07 / REFLECTION';
-    };
-    reorderCaseStudy();
-    document.addEventListener('DOMContentLoaded', reorderCaseStudy);
-    window.scrollTo(0, 0);
-    setTimeout(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }), 80);
+    const roleSection = [...document.querySelectorAll('section')].find((el) => el.querySelector('.section-label')?.textContent.trim().startsWith('07 / ROLE LENSES'));
+    if (roleSection) roleSection.remove();
+    const reflectionSection = [...document.querySelectorAll('section')].find((el) => el.querySelector('.section-label')?.textContent.trim().startsWith('08 / REFLECTION'));
+    if (reflectionSection) reflectionSection.querySelector('.section-label').textContent = '07 / REFLECTION';
   </script>
 </body>
 </html>
