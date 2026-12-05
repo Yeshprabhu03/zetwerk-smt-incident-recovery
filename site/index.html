@@ -70,10 +70,13 @@
         byLabel('05C / EVIDENCE ARTIFACTS'),
         byLabel('06 / PILOT RESULT'),
         byLabel('06A / PRODUCTION READINESS'),
-        byLabel('07 / ROLE LENSES'),
         byLabel('08 / REFLECTION')
       ].filter(Boolean);
       ordered.forEach((section) => main.appendChild(section));
+      const roleLenses = byLabel('07 / ROLE LENSES');
+      if (roleLenses) roleLenses.remove();
+      const reflection = byLabel('08 / REFLECTION');
+      if (reflection) reflection.querySelector('.section-label').textContent = '07 / REFLECTION';
     };
     reorderCaseStudy();
     document.addEventListener('DOMContentLoaded', reorderCaseStudy);
