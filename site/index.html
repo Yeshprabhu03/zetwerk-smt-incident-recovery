@@ -51,6 +51,7 @@
   <footer><span>Yeshwanth Dayananda · Northstar Manufacturing case study</span><span>Synthetic public reconstruction · 2026</span></footer>
   <script>
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    document.documentElement.style.overflowAnchor = 'none';
     const reorderCaseStudy = () => {
       const main = document.querySelector('main');
       if (!main) return;
@@ -82,6 +83,7 @@
     reorderCaseStudy();
     document.addEventListener('DOMContentLoaded', reorderCaseStudy);
     window.scrollTo(0, 0);
+    setTimeout(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }), 80);
   </script>
 </body>
 </html>
