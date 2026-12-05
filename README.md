@@ -11,7 +11,7 @@ In the original two-week pilot and demo period, observed mean time to recovery (
 - `site/` — the technical case-study site
 - `prototype/` — a Streamlit reconstruction using synthetic data
 - `data/` — invented station, owner, and incident records
-- `docs/` — architecture, role lenses, assumptions, and confidentiality notes
+- `docs/` — architecture, data model, routing logic, assumptions, and confidentiality notes
 - `evaluation/` — baseline versus pilot analysis
 
 ## Run the prototype
@@ -23,16 +23,10 @@ pip install -r prototype/requirements.txt
 streamlit run prototype/streamlit_app.py
 ```
 
-The prototype demonstrates station-to-owner routing, alert generation, triage acknowledgement, recovery tracking, and MTTR comparison. It does not connect to Northstar Manufacturing, MES, Snowflake, Slack, or any internal system.
+The prototype demonstrates station-to-owner routing, alert generation, triage acknowledgement, recovery tracking, and MTTR comparison. It does not connect to Northstar Manufacturing, MES, Snowflake, Microsoft Teams, or any internal system.
 
 ## Original environment
 
 The original work involved enterprise application and data integration across a manufacturing environment, including MES, a data lake/Snowflake, dbt-style data models, Power Apps, Power BI, Microsoft 365, and notification workflows. This repository uses synthetic data and a lightweight local implementation to make the reasoning inspectable without exposing confidential artifacts.
-
-## Role lenses
-
-- **Product management:** turn an ambiguous integration mandate into a focused KPI-led use case.
-- **Solutions engineering:** map stakeholder needs to a solution, architecture, demo, and business value.
-- **Forward-deployed / deployment strategy:** work with operators in their environment, fit the workflow to real constraints, and move from pilot to adoption.
 
 See the full case study at [`site/index.html`](site/index.html).
