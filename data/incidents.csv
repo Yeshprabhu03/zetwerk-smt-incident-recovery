@@ -1,0 +1,11 @@
+incident_id,station_id,started_at,baseline_mttr_minutes,pilot_mttr_minutes,severity,category,status
+INC-001,SMT-03,2026-05-04 08:14,47,13,Critical,Feeder alignment,Recovered
+INC-002,SMT-01,2026-05-04 11:32,42,11,High,Material changeover,Recovered
+INC-003,SMT-05,2026-05-05 09:06,51,14,High,Inspection fault,Recovered
+INC-004,SMT-04,2026-05-06 14:18,45,12,Critical,Temperature drift,Recovered
+INC-005,SMT-02,2026-05-07 10:41,49,10,Critical,Inspection queue,Recovered
+INC-006,SMT-03,2026-05-08 16:05,44,13,High,Component placement,Recovered
+INC-007,SMT-01,2026-05-11 07:52,46,12,High,Stencil alignment,Recovered
+INC-008,SMT-05,2026-05-12 13:27,43,11,High,Camera calibration,Recovered
+INC-009,SMT-04,2026-05-13 15:11,50,13,Critical,Conveyor fault,Recovered
+INC-010,SMT-02,2026-05-14 09:44,48,12,Critical,False reject spike,Recovered

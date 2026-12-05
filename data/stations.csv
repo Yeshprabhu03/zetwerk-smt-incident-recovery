@@ -1,0 +1,8 @@
+station_id,line,station_name,owner,team,criticality
+SMT-01,SMT,Stencil Printer,Anika Rao,SMT Operations,Critical
+SMT-02,SMT,Solder Paste Inspection,Marco Silva,Quality,Critical
+SMT-03,SMT,Pick and Place,Daniel Kim,SMT Operations,Critical
+SMT-04,SMT,Reflow Oven,Priya Shah,Process Engineering,High
+SMT-05,SMT,Automated Optical Inspection,Leah Chen,Quality,High
+ASSY-01,Assembly,Final Assembly Cell,Noah Williams,Assembly Operations,High
+TEST-01,Test,Functional Test Bench,Samir Patel,Test Engineering,High

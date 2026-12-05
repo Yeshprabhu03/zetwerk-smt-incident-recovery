@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A Zetwerk manufacturing systems integration case study: routing SMT incidents to the right owner and reducing observed pilot MTTR." />
+  <title>SMT Incident Recovery · Yeshwanth Dayananda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><div class="brand"><span class="status-dot"></span> YD / FIELD SYSTEMS CASE 01</div><a href="https://github.com/Yeshprabhu03/zetwerk-smt-incident-recovery">View repository ↗</a></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ZETWERK · MANUFACTURING SYSTEMS INTEGRATION</div>
+      <h1>From plant integration<br><em>to faster recovery.</em></h1>
+      <p class="lede">How I mapped a newly acquired plant, found an SMT incident-ownership gap, and helped turn a 40–50 minute recovery pattern into an observed ~12 minute pilot result.</p>
+      <div class="hero-meta"><span>Product management</span><span>Solutions engineering</span><span>FDE / deployment strategy</span></div>
+    </section>
+
+    <section class="metric-strip">
+      <div><small>BASELINE MTTR</small><strong>40–50<span> min</span></strong><p>Historical incident pattern</p></div>
+      <div class="arrow">→</div>
+      <div class="signal"><small>PILOT MTTR</small><strong>~12<span> min</span></strong><p>Observed over ~2 weeks</p></div>
+      <div><small>SCOPE</small><strong>1<span> workflow</span></strong><p>SMT station ownership</p></div>
+    </section>
+
+    <section class="section split" id="context"><div class="section-label">01 / CONTEXT</div><div><h2>The request was integration. The real work was understanding.</h2><p>Zetwerk had acquired a plant and needed to connect it to the existing operating ecosystem. Leadership wanted visibility across plants, better load distribution, and a consistent view of operational performance. “Integrate the plant” was a necessary goal, but not a buildable use case.</p><p>I started by working from the top of the organization down to the shop floor: leadership, plant managers, station managers, operators, systems, data flows, and the KPIs people actually used to run the line.</p></div></section>
+
+    <section class="section split alt"><div class="section-label">02 / DISCOVERY</div><div><h2>The system map was also an operating-model map.</h2><div class="cards"><article><b>Leadership view</b><p>How is the new plant performing, and how can manufacturing load move across the network?</p></article><article><b>Plant view</b><p>Which stations, teams, and constraints determine whether production stays online?</p></article><article><b>Operator view</b><p>Which signals matter during a shift, and what would make a new workflow slow the line down?</p></article></div><p class="callout">The data was messy and the managers were rightly protective of their KPIs. The adoption problem was not “people dislike technology.” It was “will this create more work while we are already short on people?”</p></div></section>
+
+    <section class="section" id="incident"><div class="section-label">03 / THE SIGNAL</div><div class="wide"><h2>An SMT incident made the hidden cost visible.</h2><p>During discovery, an SMT-line incident required cross-functional coordination to determine who should take ownership, triage the issue, and get the station back online. Experienced managers knew how to make the process work, but it depended on people finding the right person quickly.</p><div class="timeline"><div><span>01</span><b>Station event</b><small>A station stops or raises an incident.</small></div><div><span>02</span><b>Ownership search</b><small>Teams coordinate to identify who should act.</small></div><div><span>03</span><b>Triage</b><small>The responsible manager is pulled into the response.</small></div><div><span>04</span><b>Recovery</b><small>Operations resume after the issue is resolved.</small></div></div><p>Looking back at incident data showed the process typically took approximately <strong>40–50 minutes</strong> from incident to recovery. That became the focused use case inside the larger integration program.</p></div></section>
+
+    <section class="section split alt"><div class="section-label">04 / SOLUTION</div><div><h2>Make ownership a data product, not a conversation.</h2><p>I worked with the managers around the KPIs they already cared about. The demo showed the data being consumed, the owner resolved from the station, and the response made visible without asking the team to invent a new operating model.</p><div class="flow"><div>MES / station event</div><i>↓</i><div>Incident + station mapping</div><i>↓</i><div>Responsible manager</div><i>↓</i><div class="accent">Slack-style alert</div><i>↓</i><div>Triage → recovery</div></div></div></section>
+
+    <section class="section split" id="technical"><div class="section-label">05 / TECHNICAL WORK</div><div><h2>From systems and data to a usable workflow.</h2><p>My work covered discovery, mapping, modeling, prototyping, and implementation support:</p><ul class="checklist"><li>Mapped stations, managers, KPIs, and operating responsibilities.</li><li>Traced data entering and leaving the MES and moving into the data lake.</li><li>Assessed the newly acquired plant against the existing Zetwerk ecosystem.</li><li>Built dbt-style data models and a Power Apps prototype.</li><li>Connected the workflow to dashboards and notification patterns.</li><li>Demonstrated the use case with the people who would operate it.</li></ul><p class="mono">Representative context: ERP / SAP · MES · QMS · PLM · WMS · ITSM · Snowflake · dbt · Power Apps · Power BI · Microsoft 365</p></div></section>
+
+    <section class="section result" id="result"><div class="section-label">06 / PILOT RESULT</div><div class="wide"><h2>The pilot made the value measurable.</h2><div class="result-grid"><div class="big-number">~12<span> min</span><small>observed pilot MTTR</small></div><div><p>The workflow ran through demos and a pilot across multiple days for approximately two weeks. When an incident occurred, the station-to-owner mapping triggered an alert to the responsible manager, who could begin triage immediately.</p><p class="callout">The sample was small. I present this as an encouraging directional result, not a production-scale statistical claim. A full rollout would validate the effect across more stations, incident types, shifts, and operators.</p></div></div></div></section>
+
+    <section class="section split alt"><div class="section-label">07 / ROLE LENSES</div><div><h2>One project. Three ways to read the work.</h2><div class="lens-grid"><article><span>PM</span><h3>Frame and prioritize</h3><p>Turn an ambiguous mandate into a measurable use case around a real operating KPI.</p></article><article><span>SE</span><h3>Translate and demonstrate</h3><p>Connect stakeholder needs, system data, workflow design, and business value.</p></article><article><span>FDE</span><h3>Fit and deploy</h3><p>Work with operators in their environment, adapt to constraints, and make the solution usable.</p></article></div></div></section>
+
+    <section class="section split"><div class="section-label">08 / REFLECTION</div><div><h2>The technology mattered because the operating model did.</h2><p>The strongest lesson was not a particular tool. It was the sequence: understand the work, establish the baseline, respect the people already carrying the operation, and build the smallest workflow that makes the business better.</p><p>The public prototype in this repository recreates that decision logic with synthetic data. It is intentionally separate from Zetwerk’s confidential implementation.</p><a class="button" href="../prototype/streamlit_app.py">Read the prototype source ↗</a> <a class="button secondary" href="../docs/architecture.md">View architecture ↗</a></div></section>
+  </main>
+  <footer><span>Yeshwanth Dayananda · Zetwerk case study</span><span>Synthetic public reconstruction · 2026</span></footer>
+</body>
+</html>

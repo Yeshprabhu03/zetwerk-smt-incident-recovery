@@ -1,0 +1,3 @@
+condition,incident_count,mean_mttr_minutes,interpretation
+Baseline,10,46.5,Historical incident pattern before ownership routing
+Pilot,10,11.9,Observed synthetic pilot-shaped sample after ownership routing
